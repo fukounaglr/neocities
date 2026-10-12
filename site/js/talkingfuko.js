@@ -51,7 +51,7 @@ const joke = [
     "cargo? yeah i hope it does",
     "catwalks? yeah it sure does.",
     "How do you call a gay ghost? A fa-ghost",
-    "What does a door on a verge of mental break down say? 'I can't handle this anymore.",
+    "What does a door on a verge of mental break down say? 'I can't handle this anymore.''",
     "When did japanese start eating eggs? A long たまご!",
     "What grows on a faggot tree? Fruits.",
     "how do you call a gay spirder? a spigot",
@@ -60,7 +60,8 @@ const joke = [
     "how do you call a sleeping male cow? a bulldozer.",
     "fungi? what's so fun about him?",
     "what will you get if you put together an angry sheep and angry cow? two animals in ba-a-a-ad moo-oo-ood",
-    "gay bloodcells be carrying homoglobin"
+    "gay bloodcells be carrying homoglobin",
+    "how does the sea greet? it waves"
         ];
 
 function sleep(ms) {

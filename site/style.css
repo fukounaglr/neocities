@@ -312,9 +312,9 @@ body {
     padding: 0;
     margin: 0 auto;
     text-align: left;
-    background: #1c1c1c;
-    background-position: center;
-    background-size: cover;
+    background-color: var(--pri);
+    /*background-position: center;*/
+    /*background-size: cover;*/
 }
 
 hr {
@@ -649,14 +649,6 @@ li a::before, li span::before {
     height: 1px;
 }
 */
-
-body {
-    background: linear-gradient(rgb(255, 255, 255, 0.8), rgba(225, 225, 225, 0)), var(--bg);
-    background: cross-fade();
-    height: fit-content;
-    min-height: 100vh;
-    position: relative;
-}
 
 .buttons img {
     width: 88px;
